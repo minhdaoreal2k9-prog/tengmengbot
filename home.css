@@ -163,7 +163,6 @@
 .home-page .cta-section > p { color: #b9a9b8; font-size: .83rem; }
 .home-page .hero-btns-center { justify-content: center; }
 .home-page .btn-cta-discord { background: #5865f2; border-color: #5865f2; }
-.home-page .btn-cta-zalo { background: #0068ff; border-color: #0068ff; }
 .home-page footer { background: transparent; border-top: 1px solid #ffffff0d; color: #8e8695; font-size: .66rem; }
 @media (max-width: 1100px) {
     .home-page .hero-inner { gap: 32px; }
@@ -184,6 +183,7 @@
     .home-page .nav-links > a { padding: 15px; text-align: center; border-bottom: 1px solid #ffffff10; }
     .home-page .social-btns { display: flex; width: 100%; justify-content: center; }
     .home-page .btn-sm { flex: 1; text-align: center; }
+    .home-page .mobile-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .home-page .mobile-action { box-shadow: none; font-weight: 600; }
     .home-page .hero { margin-top: 112px; padding: 48px 24px; }
     .home-page .hero-inner { gap: 28px; }
