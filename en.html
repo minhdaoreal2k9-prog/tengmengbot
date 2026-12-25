@@ -24,7 +24,9 @@
     <meta name="twitter:image" content="https://immo-rok.com/immortal-rok-banner.png?v=20260812-2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="icon" type="image/png" href="image_0.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=20261015-seo1">
+    <link rel="stylesheet" href="home.css?v=20261225-1">
     <script defer src="script.js?v=20260803-security1"></script>
     <meta name="robots" content="index,follow,max-image-preview:large">
     <meta property="og:site_name" content="IMMORTAL ROK">
@@ -69,8 +71,9 @@
 }
     </script>
 </head>
-<body>
+<body class="home-page">
 
+    <a class="skip-link" href="#services">Đến bảng giá</a>
     <header>
     <div class="navbar">
         <a href="#" class="logo" aria-label="Trang chủ IMMORTAL ROK"><img src="immortal-rok-logo.png?v=20260812-2" alt="" aria-hidden="true"><span>IMMORTAL <strong>ROK</strong></span></a>
@@ -78,9 +81,9 @@
         <div class="mobile-actions" aria-label="Truy cập nhanh">
             <a href="panel.html?lang=vi" class="mobile-action mobile-panel"><i class="fa-solid fa-gauge-high"></i><span>Panel</span></a>
             <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="mobile-action mobile-discord"><i class="fa-brands fa-discord"></i><span>Discord</span></a>
-            <a href="https://zalo.me/0778778954" target="_blank" rel="noopener noreferrer" class="mobile-action mobile-zalo"><i class="fa-solid fa-comment"></i><span>Zalo</span></a>
+            <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="mobile-action mobile-zalo"><i class="fa-solid fa-comment"></i><span>Zalo</span></a>
         </div>
-        
+
         <button class="hamburger" id="hamburger" type="button" aria-label="Mở menu" aria-controls="nav-menu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -93,26 +96,38 @@
                 <a href="#guide">HƯỚNG DẪN</a>
                 <a href="#features">TÍNH NĂNG</a>
                 <div class="lang-switch">
-                    <a href="en.html" class="active">VI</a>
+                    <a href="en.html" class="active" aria-current="page">VI</a>
                     <span class="language-divider" aria-hidden="true">|</span>
                     <a href="/">EN</a>
                 </div>
             </div>
             <div class="social-btns">
                 <a href="panel.html?lang=vi" class="btn-sm btn-panel">PANEL</a>
-                <a href="https://zalo.me/0778778954" target="_blank" rel="noopener noreferrer" class="btn-sm btn-zalo">ZALO</a>
+                <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="btn-sm btn-zalo">ZALO</a>
                 <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-sm btn-discord">DISCORD</a>
             </div>
         </div>
     </div>
 </header>
 
-    <section class="hero">
-        <h1><span>IMMORTAL ROK</span> BOT RISE OF KINGDOMS</h1>
-        <p>Giải pháp tự động hóa chuyên nghiệp cho Rise of Kingdoms. Tiết kiệm thời gian, vận hành 24/7 và quản lý mọi thiết bị đã liên kết an toàn ngay trên Web Panel chính thức.</p>
-        <div class="hero-btns">
-            <a href="#services" class="btn-primary">XEM DỊCH VỤ</a>
-            <a href="https://discord.com/invite/PBPZahPY6r" class="btn-outline" target="_blank" rel="noopener noreferrer">LIÊN HỆ NGAY</a>
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <p class="hero-eyebrow"><span aria-hidden="true"></span> RISE OF KINGDOMS AUTOMATION</p>
+                <h1 id="hero-title"><span>IMMORTAL</span> ROK</h1>
+                <h2 class="hero-heading">Làm chủ vương quốc.<br><em>Tối ưu từng hành trình.</em></h2>
+                <p class="hero-description">Farm gem, thu thập tài nguyên và kéo man với IMMORTAL ROK. Quản lý các thiết bị đã liên kết ngay trên một Web Panel.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn-primary">KHÁM PHÁ BẢNG GIÁ <span aria-hidden="true">→</span></a>
+                    <a href="https://zalo.me/0339654613" class="btn-outline" target="_blank" rel="noopener noreferrer">LIÊN HỆ ZALO <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="hero-facts"><div><strong>Gem & RSS</strong><span>Thu thập</span></div><div><strong>Kéo man</strong><span>Bar chaining</span></div><div><strong>Web Panel</strong><span>Điều khiển</span></div></div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="visual-label"><span></span>VƯƠNG QUỐC CỦA BẠN. TRONG TẦM TAY.</div>
+                <img src="immortal-rok-logo.png?v=20260812-2" alt="" width="1280" height="1280" fetchpriority="high">
+                <div class="visual-footer"><span>IMMORTAL ROK</span><span>MỘT PANEL · MỌI THAO TÁC</span></div>
+            </div>
         </div>
     </section>
 
@@ -123,30 +138,66 @@
         <div class="premium-grid">
             <div class="premium-card">
                 <i class="fa-regular fa-gem premium-gem"></i>
-                <h3>Cày 10k - 30k Gem/Ngày</h3>
-                <p>Thuật toán quét map siêu tốc, tối ưu hóa luân chuyển đạo quân. Đảm bảo thu hoạch lượng Gem khổng lồ mỗi ngày mà không lãng phí 1s nào.</p>
+                <h3>Farm gem & tài nguyên</h3>
+                <p>Tập trung vào hành trình của bạn, để bot hỗ trợ thu thập gem và tài nguyên theo cấu hình đã chọn.</p>
             </div>
             <div class="premium-card">
-                <i class="fa-solid fa-user-ninja premium-tech"></i>
-                <h3>Công Nghệ 5.0</h3>
-                <p>Được phát triển từ công nghệ tự động hóa tiên tiến với sự góp sức của đội ngũ dev Android game chuyên nghiệp, hệ thống mô phỏng chính xác 100% hành vi người chơi thực: từ độ trễ (delay) ngẫu nhiên, tốc độ lướt cho đến từng vị trí click. Tạm biệt hoàn toàn các thao tác máy móc cứng nhắc!</p>
+                <i class="fa-solid fa-sliders premium-tech"></i>
+                <h3>Tùy chỉnh theo nhu cầu</h3>
+                <p>Chọn gói chính, combo kéo man + gem hoặc dịch vụ RSS và kéo man riêng cho từng mục tiêu.</p>
             </div>
             <div class="premium-card">
-                <i class="fa-solid fa-shield-virus premium-shield"></i>
-                <h3>Anti-Cheat Cấp Quân Sự</h3>
-                <p>Vượt qua mọi rào cản quét hệ thống của game. Tự động bật khiên, Taskkill ẩn mình tức thì khi có người soi (scout) hoặc phát hiện bất thường.</p>
+                <i class="fa-solid fa-display premium-shield"></i>
+                <h3>Điều khiển từ Web Panel</h3>
+                <p>Bật, tắt tính năng và theo dõi trạng thái thiết bị đã liên kết ngay trên một giao diện.</p>
             </div>
         </div>
     </section>
-    <section id="services" class="section-container">
-        <div class="section-title">
-            <h2>Dịch vụ của chúng tôi</h2>
+    <section id="services" class="section-container pricing-section" aria-labelledby="pricing-title">
+        <div class="pricing-heading">
+            <div><p class="section-kicker">BẢNG GIÁ DỊCH VỤ</p><h2 id="pricing-title">Chọn gói cho hành trình của bạn.</h2></div>
+            <p>Gói chính, combo hoặc dịch vụ riêng — chọn đúng nhu cầu của bạn.</p>
         </div>
-        
-        <div class="services-grid">
-            <div class="service-card">
+        <div class="services-grid main-plans"><article class="service-card plan-card">
+                <div class="plan-top"><span class="plan-icon"><i class="fa-regular fa-gem" aria-hidden="true"></i></span></div>
+                <p class="plan-category">GÓI CHÍNH</p>
+                <h3 class="service-title">Gói 30 ngày</h3>
+                <div class="service-price">600k<span>/ 30 ngày</span></div>
+                <ul class="service-features"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Thu thập tài nguyên & gem</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Hoạt động hằng ngày & liên minh</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Quản lý trên Web Panel</li></ul>
+                <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="btn-block">CHỌN GÓI NÀY <span aria-hidden="true">↗</span></a>
+            </article><article class="service-card plan-card">
+                <div class="plan-top"><span class="plan-icon"><i class="fa-regular fa-calendar" aria-hidden="true"></i></span><span class="plan-badge">DÀI HẠN</span></div>
+                <p class="plan-category">GÓI CHÍNH</p>
+                <h3 class="service-title">Gói 3 tháng</h3>
+                <div class="service-price">1.550k<span>/ 3 tháng</span></div>
+                <ul class="service-features"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Thu thập tài nguyên & gem</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Hoạt động hằng ngày & liên minh</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Quản lý trên Web Panel</li></ul>
+                <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="btn-block">CHỌN GÓI NÀY <span aria-hidden="true">↗</span></a>
+            </article><article class="service-card plan-card plan-featured">
+                <div class="plan-top"><span class="plan-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span><span class="plan-badge">COMBO</span></div>
+                <p class="plan-category">COMBO</p>
+                <h3 class="service-title">Kéo man + Gem</h3>
+                <div class="service-price">1.150k<span>/ 1 tháng</span></div>
+                <ul class="service-features"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Kéo man (bar chaining)</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Thu thập gem</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Quản lý trên Web Panel</li></ul>
+                <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="btn-block">CHỌN GÓI NÀY <span aria-hidden="true">↗</span></a>
+            </article><article class="service-card plan-card">
+                <div class="plan-top"><span class="plan-icon"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i></span></div>
+                <p class="plan-category">TÀI NGUYÊN</p>
+                <h3 class="service-title">Bot RSS</h3>
+                <div class="service-price">350k<span>/ 30 ngày</span></div>
+                <ul class="service-features"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Thu thập tài nguyên RSS</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Lương thực · Gỗ · Đá · Vàng</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Quản lý trên Web Panel</li></ul>
+                <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="btn-block">CHỌN GÓI NÀY <span aria-hidden="true">↗</span></a>
+            </article></div>
+        <article class="chain-plan" aria-labelledby="chain-title">
+            <div class="chain-intro"><span class="plan-icon"><i class="fa-solid fa-crosshairs" aria-hidden="true"></i></span><div><h3 id="chain-title">Kéo man lẻ</h3><p>Bar chaining · Linh hoạt theo thời gian sử dụng</p></div></div>
+            <div class="chain-options"><div class="chain-option"><span>7 ngày</span><strong>350k</strong></div><div class="chain-option"><span>15 ngày</span><strong>450k</strong></div><div class="chain-option"><span>30 ngày</span><strong>600k</strong></div></div>
+            <a class="btn-block" href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer">ĐĂNG KÝ KÉO MAN <span aria-hidden="true">↗</span></a>
+        </article>
+        <p class="pricing-note">Giá hiển thị bằng VNĐ · k = 1.000đ. Liên hệ Zalo 0339654613 để đăng ký.</p>
+        <details class="additional-plans">
+            <summary>Gói trải nghiệm, gói tuần & gói team<span aria-hidden="true">+</span></summary>
+            <div class="services-grid additional-grid"><div class="service-card">
                 <h3 class="service-title">GÓI TRẢI NGHIỆM</h3>
-                <div class="service-price"><span class="fake-price">84k</span>70k <span>/ 3 ngày</span></div>
+                <div class="service-price">70k <span>/ 3 ngày</span></div>
                 <ul class="service-features">
                     <li><i class="fa-solid fa-check"></i> Thu thập mọi tài nguyên & Đá quý</li>
                     <li><i class="fa-solid fa-check"></i> Tự động đánh man rợ & Luyện lính</li>
@@ -155,11 +206,9 @@
                     <li><i class="fa-solid fa-check"></i> Quản lý tập trung trên Web Panel</li>
                 </ul>
                 <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-block">ĐẶT MUA NGAY</a>
-            </div>
-
-            <div class="service-card">
+            </div><div class="service-card">
                 <h3 class="service-title">GÓI TUẦN</h3>
-                <div class="service-price"><span class="fake-price">180k</span>150k <span>/ 7 ngày</span></div>
+                <div class="service-price">150k <span>/ 7 ngày</span></div>
                 <ul class="service-features">
                     <li><i class="fa-solid fa-check"></i> Thu thập mọi tài nguyên & Đá quý</li>
                     <li><i class="fa-solid fa-check"></i> Tự động đánh man rợ & Luyện lính</li>
@@ -168,35 +217,7 @@
                     <li><i class="fa-solid fa-check"></i> Quản lý tập trung trên Web Panel</li>
                 </ul>
                 <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-block">ĐẶT MUA NGAY</a>
-            </div>
-
-            <div class="service-card">
-                <h3 class="service-title">GÓI THÁNG</h3>
-                <div class="service-price"><span class="fake-price">540k</span>450k <span>/ 1 tháng</span></div>
-                <ul class="service-features">
-                    <li><i class="fa-solid fa-check"></i> Thu thập mọi tài nguyên & Đá quý</li>
-                    <li><i class="fa-solid fa-check"></i> Tự động đánh man rợ & Luyện lính</li>
-                    <li><i class="fa-solid fa-check"></i> Tự động Rally & Hỗ trợ Liên minh</li>
-                    <li><i class="fa-solid fa-check"></i> Nhận quà sự kiện & Thương nhân</li>
-                    <li><i class="fa-solid fa-check"></i> Quản lý tập trung trên Web Panel</li>
-                </ul>
-                <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-block">ĐẶT MUA NGAY</a>
-            </div>
-
-            <div class="service-card">
-                <h3 class="service-title">GÓI QUÝ (TIẾT KIỆM)</h3>
-                <div class="service-price"><span class="fake-price">1.500k</span>1.250k <span>/ 3 tháng</span></div>
-                <ul class="service-features">
-                    <li><i class="fa-solid fa-check"></i> Thu thập mọi tài nguyên & Đá quý</li>
-                    <li><i class="fa-solid fa-check"></i> Tự động đánh man rợ & Luyện lính</li>
-                    <li><i class="fa-solid fa-check"></i> Tự động Rally & Hỗ trợ Liên minh</li>
-                    <li><i class="fa-solid fa-check"></i> Nhận quà sự kiện & Thương nhân</li>
-                    <li><i class="fa-solid fa-check"></i> Quản lý tập trung trên Web Panel</li>
-                </ul>
-                <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-block">ĐẶT MUA NGAY</a>
-            </div>
-
-            <div class="service-card service-card-team">
+            </div><div class="service-card service-card-team">
                 <h3 class="service-title">GÓI TEAM</h3>
                 <div class="service-price">400k <span>/ 1 tháng</span></div>
                 <p class="team-minimum">Dành cho team từ 5 người</p>
@@ -208,8 +229,8 @@
                     <li><i class="fa-solid fa-check"></i> Quản lý tập trung trên Web Panel</li>
                 </ul>
                 <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-block">ĐẶT MUA NGAY</a>
-            </div>
-        </div>
+            </div></div>
+        </details>
     </section>
 
     <section id="guide" class="section-container">
@@ -289,15 +310,15 @@
     <div class="section-title">
         <h2>Showcase Bot</h2>
     </div>
-    
+
     <div class="video-wrapper">
         <div class="video-frame">
-            <iframe 
+            <iframe
                 src="https://www.youtube.com/embed/nOM_nh_5dME"
                 title="Immortal Bot | Auto Rise Of Kingdoms"
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" 
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen>
             </iframe>
         </div>
@@ -308,7 +329,7 @@
         <div class="section-title">
             <h2>DANH SÁCH TÍNH NĂNG</h2>
         </div>
-        
+
         <div class="feature-grid">
             <div class="feature-item">
                 <i class="fa-solid fa-wheat-awn"></i>
@@ -383,7 +404,7 @@
             <article class="faq-card"><h3>Bắt đầu sử dụng bot ROK như thế nào?</h3><p>Liên hệ kênh hỗ trợ trên trang, chọn gói dịch vụ và chờ kích hoạt thiết bị. Sau đó đăng nhập Web Panel và mở thiết bị đã liên kết. Xem <a href="guild.html#vietnamese">hướng dẫn đăng ký và sử dụng Web Panel</a> để làm từng bước.</p></article>
             <article class="faq-card"><h3>Có thể bật riêng auto farm và rally không?</h3><p>Web Panel có công tắc cho từng tác vụ được hỗ trợ. Trong thiết bị đã liên kết, bạn có thể quản lý đào tài nguyên, man rợ, tham gia hoặc mở rally, chữa thương và luyện lính theo gói đang hoạt động.</p></article>
             <article class="faq-card"><h3>Có cần gửi lệnh Discord để bật hoặc dừng bot không?</h3><p>Bạn dùng START, STOP và các công tắc tính năng ngay trên Web Panel. Discord dùng để đăng nhập hoặc liên hệ hỗ trợ; không cần gửi lệnh điều khiển bot.</p></article>
-            <article class="faq-card"><h3>Bot Rise of Kingdoms có những gói dịch vụ nào?</h3><p>Mục dịch vụ có gói trải nghiệm, tuần, tháng, quý và team. Xem giá cùng thời hạn hiện tại ở phía trên, rồi liên hệ hỗ trợ để xác nhận việc kích hoạt thiết bị.</p></article>
+            <article class="faq-card"><h3>Hiện có những gói dịch vụ nào?</h3><p>Bạn có thể chọn gói 30 ngày, gói 3 tháng, combo kéo man + gem, bot RSS hoặc kéo man lẻ 7, 15 và 30 ngày. Gói trải nghiệm, gói tuần và gói team nằm trong mục mở rộng của bảng giá.</p></article>
             <article class="faq-card"><h3>Xem hướng dẫn bot ROK bằng tiếng Anh ở đâu?</h3><p>Bạn có thể mở <a href="index.html">trang IMMORTAL ROK tiếng Anh</a> để xem tính năng và dịch vụ, hoặc đọc <a href="guild.html#english">hướng dẫn Web Panel tiếng Anh</a>.</p></article>
         </div>
     </section>
@@ -393,7 +414,7 @@
         <p>Tham gia cộng đồng của chúng tôi ngay hôm nay để nhận tư vấn và dùng thử miễn phí 1 ngày!</p>
         <div class="hero-btns hero-btns-center">
             <a href="https://discord.com/invite/PBPZahPY6r" target="_blank" rel="noopener noreferrer" class="btn-primary btn-cta-discord"><i class="fa-brands fa-discord"></i> LIÊN HỆ DISCORD</a>
-            <a href="https://zalo.me/0778778954" target="_blank" rel="noopener noreferrer" class="btn-primary btn-cta-zalo"><i class="fa-solid fa-comment"></i> LIÊN HỆ ZALO</a>
+            <a href="https://zalo.me/0339654613" target="_blank" rel="noopener noreferrer" class="btn-primary btn-cta-zalo"><i class="fa-solid fa-comment"></i> ZALO · 0339654613</a>
         </div>
     </section>
 
